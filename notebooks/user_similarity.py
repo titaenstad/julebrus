@@ -27,7 +27,7 @@ def _(mo):
 
 @app.cell
 def _(Path, mo, read_user_files):
-    data_dir = Path(__file__).resolve().parent.parent / "data" / "2025"
+    data_dir = Path(__file__).resolve().parent.parent / "data" / "2026"
 
     user_files = sorted((data_dir / "user_data").glob("*.tsv"))
     mo.stop(len(user_files) < 2, mo.md("Trenger minst to rangeringer for å sammenligne."))
